@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
 Supplementary computational script for
-"Permutation binomials and trinomials over finite fields via weighted
-cyclotomic traces" (JAMC-D-26-05054).
+"Permutation binomials and trinomials over finite fields via cyclotomic
+mappings and difference-quotient sets" (JAMC-D-26-05054).
 
 For an odd prime ell | p-1, s=(p-1)/ell, and coefficient 3, this script
 computes the cyclotomic map Sigma_p: Z/ell Z -> Z/ell Z defined by
