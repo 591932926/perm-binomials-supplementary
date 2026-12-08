@@ -1,5 +1,7 @@
 # Supplementary material — JAMC-D-26-05054
 
+Repository: <https://github.com/591932926/perm-binomials-supplementary>
+
 Paper: *Permutation binomials and trinomials over finite fields via cyclotomic mappings and difference-quotient sets*.
 
 This directory contains the reproducible computations behind Table 1 and the
